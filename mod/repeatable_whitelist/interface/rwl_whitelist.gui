@@ -4,7 +4,7 @@ guiTypes = {
 		orientation = center
 		origo = center
 		moveable = yes
-		size = { width = 680 height = 534 }
+		size = { width = 520 height = 624 }
 
 		background = {
 			name = "background"
@@ -16,7 +16,7 @@ guiTypes = {
 			text = "rwl_title"
 			position = { x = 20 y = 12 }
 			font = "malgun_goth_24"
-			maxWidth = 595
+			maxWidth = 435
 			maxHeight = 32
 			alwaysTransparent = yes
 		}
@@ -33,7 +33,7 @@ guiTypes = {
 			name = "alien_message"
 			position = { x = 20 y = 47 }
 			font = "cg_16b"
-			maxWidth = 640
+			maxWidth = 480
 			maxHeight = 54
 			alwaysTransparent = yes
 			scrollbartype = "standardtext_slider"
@@ -147,14 +147,14 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "EVENT_DIPLO"
-			position = { x = 20 y = 102 }
-			size = { width = 640 height = 418 }
+			position = { x = 20 y = 94 }
+			size = { width = 474 height = 516 }
 
 			instantTextBoxType = {
 				name = "action_title"
 				position = { x = 0 y = 0 }
 				font = "cg_16b"
-				maxWidth = 625
+				maxWidth = 450
 				maxHeight = 25
 				alwaysTransparent = yes
 			}
@@ -167,11 +167,12 @@ guiTypes = {
 
 			listboxType = {
 				name = "option_list"
-				position = { x = 0 y = 30 }
-				size = { x = 640 y = 388 }
+				position = { x = 0 y = 24 }
+				size = { x = 474 y = 492 }
 				borderSize = { x = 0 y = 0 }
-				spacing = 2
+				spacing = 1
 				scrollbartype = "standardlistbox_slider"
+				orientation = "UPPER_LEFT"
 			}
 		}
 	}

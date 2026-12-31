@@ -56,3 +56,7 @@ V lokálních modech jsou herní definice v `common\` rozdělené podle typu, na
 - Přidávej jen adresáře, které mod potřebuje: například `common\` pro herní definice, `events\` pro události a `localisation\` pro zobrazované texty.
 - Pro nové identifikátory používej jedinečnou předponu nebo jmenný prostor. Herní definice přepisuj jen v nezbytném rozsahu a případné závislosti uveď v metadatech.
 - Pokud zadání nelze splnit běžným modem pro Stellaris, stručně vysvětli konkrétní omezení a skonči. Nenavrhuj ani nevytvářej náhradní řešení mimo mod, pokud si je uživatel výslovně nevyžádá.
+
+## Git
+
+- Po každé dokončené změně v tomto repozitáři ji ověř a vytvoř lokální commit. Do commitu zahrň jen soubory související s úkolem, ne provozní změny hry nebo launcheru.

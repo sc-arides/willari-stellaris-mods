@@ -10,25 +10,21 @@ country_event = {
 
 	option = {
 		name = CLOSE
-		custom_gui = rwl_row_navigation
 		default_hide_option = yes
 	}
 
 	option = {
 		name = PHYSICS
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.2 } }
 	}
 
 	option = {
 		name = SOCIETY
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.3 } }
 	}
 
 	option = {
 		name = ENGINEERING
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.4 } }
 	}
 }
@@ -43,19 +39,16 @@ country_event = {
 
 	option = {
 		name = CLOSE
-		custom_gui = rwl_row_navigation
 		default_hide_option = yes
 	}
 
 	option = {
 		name = BACK
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.1 } }
 	}
 
 	option = {
 		name = rwl_tech_cosmogenesis_thesis_off
-		custom_gui = "rwl_row_tech_cosmogenesis_thesis"
 		trigger = { NOT = { has_country_flag = rwl_tech_cosmogenesis_thesis } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_cosmogenesis_thesis
@@ -65,7 +58,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_cosmogenesis_thesis_on
-		custom_gui = "rwl_row_tech_cosmogenesis_thesis"
 		trigger = { has_country_flag = rwl_tech_cosmogenesis_thesis }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_cosmogenesis_thesis
@@ -75,7 +67,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_energy_output_off
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_energy_output"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_tile_energy_output } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_tile_energy_output
@@ -85,7 +76,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_energy_output_on
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_energy_output"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_tile_energy_output }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_tile_energy_output
@@ -95,7 +85,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_shield_output_off
-		custom_gui = "rwl_row_tech_repeatable_improved_shield_output"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_shield_output } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_shield_output
@@ -105,7 +94,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_shield_output_on
-		custom_gui = "rwl_row_tech_repeatable_improved_shield_output"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_shield_output }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_shield_output
@@ -115,7 +103,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_energy_damage_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_energy_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_energy_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_energy_damage
@@ -125,7 +112,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_energy_damage_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_energy_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_energy_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_energy_damage
@@ -135,7 +121,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_energy_fire_rate_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_energy_fire_rate"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_energy_fire_rate } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_energy_fire_rate
@@ -145,7 +130,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_energy_fire_rate_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_energy_fire_rate"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_energy_fire_rate }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_energy_fire_rate
@@ -155,7 +139,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_reduced_building_cost_off
-		custom_gui = "rwl_row_tech_repeatable_reduced_building_cost"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_reduced_building_cost } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_reduced_building_cost
@@ -165,7 +148,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_reduced_building_cost_on
-		custom_gui = "rwl_row_tech_repeatable_reduced_building_cost"
 		trigger = { has_country_flag = rwl_tech_repeatable_reduced_building_cost }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_reduced_building_cost
@@ -184,19 +166,16 @@ country_event = {
 
 	option = {
 		name = CLOSE
-		custom_gui = rwl_row_navigation
 		default_hide_option = yes
 	}
 
 	option = {
 		name = BACK
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.1 } }
 	}
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_food_output_off
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_food_output"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_tile_food_output } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_tile_food_output
@@ -206,7 +185,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_food_output_on
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_food_output"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_tile_food_output }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_tile_food_output
@@ -216,7 +194,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_core_system_cap_off
-		custom_gui = "rwl_row_tech_repeatable_improved_core_system_cap"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_core_system_cap } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_core_system_cap
@@ -226,7 +203,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_core_system_cap_on
-		custom_gui = "rwl_row_tech_repeatable_improved_core_system_cap"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_core_system_cap }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_core_system_cap
@@ -236,7 +212,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_army_damage_off
-		custom_gui = "rwl_row_tech_repeatable_improved_army_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_army_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_army_damage
@@ -246,7 +221,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_army_damage_on
-		custom_gui = "rwl_row_tech_repeatable_improved_army_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_army_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_army_damage
@@ -256,7 +230,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_army_health_off
-		custom_gui = "rwl_row_tech_repeatable_improved_army_health"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_army_health } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_army_health
@@ -266,7 +239,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_army_health_on
-		custom_gui = "rwl_row_tech_repeatable_improved_army_health"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_army_health }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_army_health
@@ -276,7 +248,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_leader_life_span_off
-		custom_gui = "rwl_row_tech_repeatable_improved_leader_life_span"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_leader_life_span } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_leader_life_span
@@ -286,7 +257,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_leader_life_span_on
-		custom_gui = "rwl_row_tech_repeatable_improved_leader_life_span"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_leader_life_span }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_leader_life_span
@@ -296,7 +266,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_naval_cap_off
-		custom_gui = "rwl_row_tech_repeatable_naval_cap"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_naval_cap } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_naval_cap
@@ -306,7 +275,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_naval_cap_on
-		custom_gui = "rwl_row_tech_repeatable_naval_cap"
 		trigger = { has_country_flag = rwl_tech_repeatable_naval_cap }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_naval_cap
@@ -316,7 +284,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_command_limit_off
-		custom_gui = "rwl_row_tech_repeatable_command_limit"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_command_limit } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_command_limit
@@ -326,7 +293,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_command_limit_on
-		custom_gui = "rwl_row_tech_repeatable_command_limit"
 		trigger = { has_country_flag = rwl_tech_repeatable_command_limit }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_command_limit
@@ -336,7 +302,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_starbase_capacity_off
-		custom_gui = "rwl_row_tech_repeatable_improved_starbase_capacity"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_starbase_capacity } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_starbase_capacity
@@ -346,7 +311,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_starbase_capacity_on
-		custom_gui = "rwl_row_tech_repeatable_improved_starbase_capacity"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_starbase_capacity }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_starbase_capacity
@@ -356,7 +320,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_strike_craft_fire_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage
@@ -366,7 +329,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_strike_craft_fire_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_damage
@@ -376,7 +338,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_strike_craft_fire_rate"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate
@@ -386,7 +347,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_strike_craft_fire_rate"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_strike_craft_fire_rate
@@ -405,19 +365,16 @@ country_event = {
 
 	option = {
 		name = CLOSE
-		custom_gui = rwl_row_navigation
 		default_hide_option = yes
 	}
 
 	option = {
 		name = BACK
-		custom_gui = rwl_row_navigation
 		hidden_effect = { country_event = { id = rwl_menu.1 } }
 	}
 
 	option = {
 		name = rwl_tech_repeatable_lcluster_clue_off
-		custom_gui = "rwl_row_tech_repeatable_lcluster_clue"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_lcluster_clue } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_lcluster_clue
@@ -427,7 +384,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_lcluster_clue_on
-		custom_gui = "rwl_row_tech_repeatable_lcluster_clue"
 		trigger = { has_country_flag = rwl_tech_repeatable_lcluster_clue }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_lcluster_clue
@@ -437,7 +393,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_mineral_output_off
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_mineral_output"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_tile_mineral_output } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_tile_mineral_output
@@ -447,7 +402,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_tile_mineral_output_on
-		custom_gui = "rwl_row_tech_repeatable_improved_tile_mineral_output"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_tile_mineral_output }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_tile_mineral_output
@@ -457,7 +411,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_military_station_damage_off
-		custom_gui = "rwl_row_tech_repeatable_improved_military_station_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_military_station_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_military_station_damage
@@ -467,7 +420,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_military_station_damage_on
-		custom_gui = "rwl_row_tech_repeatable_improved_military_station_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_military_station_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_military_station_damage
@@ -477,7 +429,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_military_station_health_off
-		custom_gui = "rwl_row_tech_repeatable_improved_military_station_health"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_military_station_health } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_military_station_health
@@ -487,7 +438,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_military_station_health_on
-		custom_gui = "rwl_row_tech_repeatable_improved_military_station_health"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_military_station_health }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_military_station_health
@@ -497,7 +447,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_armor_output_off
-		custom_gui = "rwl_row_tech_repeatable_improved_armor_output"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_improved_armor_output } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_improved_armor_output
@@ -507,7 +456,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_improved_armor_output_on
-		custom_gui = "rwl_row_tech_repeatable_improved_armor_output"
 		trigger = { has_country_flag = rwl_tech_repeatable_improved_armor_output }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_improved_armor_output
@@ -517,7 +465,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_explosive_damage_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_explosive_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_explosive_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_explosive_damage
@@ -527,7 +474,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_explosive_damage_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_explosive_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_explosive_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_explosive_damage
@@ -537,7 +483,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_explosive_fire_rate_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_explosive_fire_rate"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_explosive_fire_rate } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_explosive_fire_rate
@@ -547,7 +492,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_explosive_fire_rate_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_explosive_fire_rate"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_explosive_fire_rate }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_explosive_fire_rate
@@ -557,7 +501,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_kinetic_damage_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_kinetic_damage"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_kinetic_damage } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_kinetic_damage
@@ -567,7 +510,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_kinetic_damage_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_kinetic_damage"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_kinetic_damage }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_kinetic_damage
@@ -577,7 +519,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_kinetic_fire_rate_off
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_kinetic_fire_rate"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_weapon_type_kinetic_fire_rate } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_weapon_type_kinetic_fire_rate
@@ -587,7 +528,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_weapon_type_kinetic_fire_rate_on
-		custom_gui = "rwl_row_tech_repeatable_weapon_type_kinetic_fire_rate"
 		trigger = { has_country_flag = rwl_tech_repeatable_weapon_type_kinetic_fire_rate }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_weapon_type_kinetic_fire_rate
@@ -597,7 +537,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_reduced_building_time_off
-		custom_gui = "rwl_row_tech_repeatable_reduced_building_time"
 		trigger = { NOT = { has_country_flag = rwl_tech_repeatable_reduced_building_time } }
 		hidden_effect = {
 			set_country_flag = rwl_tech_repeatable_reduced_building_time
@@ -607,7 +546,6 @@ country_event = {
 
 	option = {
 		name = rwl_tech_repeatable_reduced_building_time_on
-		custom_gui = "rwl_row_tech_repeatable_reduced_building_time"
 		trigger = { has_country_flag = rwl_tech_repeatable_reduced_building_time }
 		hidden_effect = {
 			remove_country_flag = rwl_tech_repeatable_reduced_building_time
