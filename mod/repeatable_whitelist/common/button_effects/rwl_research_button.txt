@@ -1,0 +1,11 @@
+rwl_open_whitelist = {
+	potential = { from = { is_ai = no } }
+	allow = { always = yes }
+
+	effect = {
+		custom_tooltip = rwl_open_tooltip
+		hidden_effect = {
+			from = { country_event = { id = rwl_menu.1 } }
+		}
+	}
+}

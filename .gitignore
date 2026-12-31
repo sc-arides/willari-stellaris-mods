@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/agents.md
+!/mod/
+
+/mod/*
+!/mod/Repeatable whitelist.mod
+!/mod/Repeatable whitelist - UI Overhaul Dynamic.mod
+!/mod/repeatable_whitelist/
+!/mod/repeatable_whitelist_uiod/

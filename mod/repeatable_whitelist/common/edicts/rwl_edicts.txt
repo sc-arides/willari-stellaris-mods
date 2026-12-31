@@ -1,0 +1,11 @@
+rwl_whitelist = {
+	icon = "GFX_edict_type_policy"
+	length = 0
+	resources = { category = edicts }
+	potential = { is_ai = no }
+	effect = {
+		custom_tooltip = rwl_open_tooltip
+		hidden_effect = { country_event = { id = rwl_menu.1 } }
+	}
+	ai_weight = { weight = 0 }
+}
