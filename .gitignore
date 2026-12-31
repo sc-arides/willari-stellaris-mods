@@ -1,10 +1,18 @@
+# Keep the Stellaris user data outside version control.
 /*
 !/.gitignore
 !/agents.md
 !/mod/
 
-/mod/*
-!/mod/Repeatable whitelist.mod
-!/mod/Repeatable whitelist - UI Overhaul Dynamic.mod
-!/mod/repeatable_whitelist/
-!/mod/repeatable_whitelist_uiod/
+# Workshop descriptors and pre-existing local mods and archives.
+/mod/ugc_*.mod
+/mod/willari_gigas/
+/mod/Willari Gigas.mod
+/mod/Willari_Rebalance/
+/mod/Willari_Rebalance.mod
+/mod/Willari_Rebalance.zip
+/mod/Willari_Ultimate_Rebalance/
+/mod/Willari_Ultimate_Rebalance.mod
+/mod/willari_strikecraft.mod
+/mod/Willari_Traits.mod
+/mod/willari_vassals_equivalent.mod
