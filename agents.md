@@ -69,6 +69,10 @@ Po načtení modu ověř přímo ve hře otevření, navigaci, zavření přes X
 - Pro nové identifikátory používej jedinečnou předponu nebo jmenný prostor. Herní definice přepisuj jen v nezbytném rozsahu a případné závislosti uveď v metadatech.
 - Pokud zadání nelze splnit běžným modem pro Stellaris, stručně vysvětli konkrétní omezení a skonči. Nenavrhuj ani nevytvářej náhradní řešení mimo mod, pokud si je uživatel výslovně nevyžádá.
 
+## Herní názvosloví
+
+- Názvy surovin, oborů výzkumu, technologií, lodí, exponátů, tradic a dalších herních prvků nepřekládej. V českých odpovědích, tabulkách i dokumentaci používej jejich přesné názvy z anglické lokalizace Stellaris (např. `Minerals`, `Physics Research`, `Corvette`); okolní text piš česky.
+
 ## Git
 
 - Po každé dokončené změně v tomto repozitáři ji ověř a vytvoř lokální commit. Do commitu zahrň jen soubory související s úkolem, ne provozní změny hry nebo launcheru.
