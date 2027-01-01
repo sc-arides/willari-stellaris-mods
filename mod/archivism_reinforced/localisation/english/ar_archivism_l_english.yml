@@ -1,5 +1,7 @@
 ﻿l_english:
  ar_analysis_limit_reached:0 "$TRIGGER_FAIL$§RArtifact Analysis is limited to five uses, or 45 with Frontier Archaeology.§!"
+ ar_analysis_cooldown:0 "Artifact Analysis Cooldown"
+ ar_analysis_on_cooldown:0 "$TRIGGER_FAIL$§RArtifact Analysis is on cooldown for two years after each use.§!"
  ar_analysis_no_reward:0 "$TRIGGER_FAIL$§RNo eligible new Specimen can be added to the archive.§!"
  ar_tr_archivism_frontier_archaeology_tt:0 "$tr_archivism_frontier_archaeology_tt$\n$ar_analysis_tradition_tt$"
  ar_tr_archivism_frontier_archaeology_nomads_tt:0 "$tr_archivism_frontier_archaeology_nomads_tt$\n$ar_analysis_tradition_tt$"

@@ -956,6 +956,10 @@ artifact_analysis = {
 
 	allow = {
 		custom_tooltip = {
+			fail_text = ar_analysis_on_cooldown
+			NOT = { has_modifier = ar_analysis_cooldown }
+		}
+		custom_tooltip = {
 			fail_text = ar_analysis_limit_reached
 			ar_has_analysis_uses_left = yes
 		}
@@ -979,6 +983,10 @@ artifact_analysis = {
 				value = 1
 			}
 			ar_award_analysis_specimen = yes
+			add_modifier = {
+				modifier = ar_analysis_cooldown
+				days = 720
+			}
 		}
 	}
 }
