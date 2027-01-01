@@ -1,0 +1,480 @@
+ar_award_reserve_specimen = {
+	random_list = {
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = acidic_spores } }
+			}
+			give_specimen = { key = acidic_spores origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = adakkaria_propaganda_poster } }
+			}
+			give_specimen = { key = adakkaria_propaganda_poster origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = alien_dining_set } }
+			}
+			give_specimen = { key = alien_dining_set origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = alien_jewelry } }
+			}
+			give_specimen = { key = alien_jewelry origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = alien_toy } }
+			}
+			give_specimen = { key = alien_toy origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = aluminium_plaque } }
+			}
+			give_specimen = { key = aluminium_plaque origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = ancient_laser_pointer } }
+			}
+			give_specimen = { key = ancient_laser_pointer origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = ancient_nuclear_armament } }
+			}
+			give_specimen = { key = ancient_nuclear_armament origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = ancient_sensor } }
+			}
+			give_specimen = { key = ancient_sensor origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = asteroid_fossils } }
+			}
+			give_specimen = { key = asteroid_fossils origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = beauty_of_planet } }
+			}
+			give_specimen = { key = beauty_of_planet origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = black_crystal } }
+			}
+			give_specimen = { key = black_crystal origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = burnt_migratory_trees } }
+			}
+			give_specimen = { key = burnt_migratory_trees origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = captain_ness_logbook } }
+			}
+			give_specimen = { key = captain_ness_logbook origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = carnivorous_megaflora } }
+			}
+			give_specimen = { key = carnivorous_megaflora origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = castaway_robot } }
+			}
+			give_specimen = { key = castaway_robot origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = cenotaph_display } }
+			}
+			give_specimen = { key = cenotaph_display origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = coprolite } }
+			}
+			give_specimen = { key = coprolite origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = cult_pendant } }
+			}
+			give_specimen = { key = cult_pendant origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = cunning_flora_specimen } }
+			}
+			give_specimen = { key = cunning_flora_specimen origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = curator_survey } }
+			}
+			give_specimen = { key = curator_survey origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = datacore_of_sinople } }
+			}
+			give_specimen = { key = datacore_of_sinople origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = dead_god_mantle } }
+			}
+			give_specimen = { key = dead_god_mantle origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = decayed_megathrusters } }
+			}
+			give_specimen = { key = decayed_megathrusters origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = decayed_satellite } }
+			}
+			give_specimen = { key = decayed_satellite origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = declaration_of_animosity } }
+			}
+			give_specimen = { key = declaration_of_animosity origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = dna_archive } }
+			}
+			give_specimen = { key = dna_archive origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = flooded_settlement_mound } }
+			}
+			give_specimen = { key = flooded_settlement_mound origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = fossilized_endoskeletons } }
+			}
+			give_specimen = { key = fossilized_endoskeletons origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = fractured_planet } }
+			}
+			give_specimen = { key = fractured_planet origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = fragmented_zroni_archive } }
+			}
+			give_specimen = { key = fragmented_zroni_archive origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = gargantua_megalus } }
+			}
+			give_specimen = { key = gargantua_megalus origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = geometric_water_currents } }
+			}
+			give_specimen = { key = geometric_water_currents origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = giant_egg_shell } }
+			}
+			give_specimen = { key = giant_egg_shell origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = grunur_data_crystal } }
+			}
+			give_specimen = { key = grunur_data_crystal origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = irassian_purge_order } }
+			}
+			give_specimen = { key = irassian_purge_order origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = kuurian_cybrex_blueprints } }
+			}
+			give_specimen = { key = kuurian_cybrex_blueprints origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = localised_aurora_borealis } }
+			}
+			give_specimen = { key = localised_aurora_borealis origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = lunatic_broker_therapy_box } }
+			}
+			give_specimen = { key = lunatic_broker_therapy_box origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = manna_fruit } }
+			}
+			give_specimen = { key = manna_fruit origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = memory_orbs } }
+			}
+			give_specimen = { key = memory_orbs origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = mercenary_story } }
+			}
+			give_specimen = { key = mercenary_story origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = mining_transmitter } }
+			}
+			give_specimen = { key = mining_transmitter origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = molten_slag } }
+			}
+			give_specimen = { key = molten_slag origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = namarian_sculpture } }
+			}
+			give_specimen = { key = namarian_sculpture origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = nanite_sludge } }
+			}
+			give_specimen = { key = nanite_sludge origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = orinthi_teeth } }
+			}
+			give_specimen = { key = orinthi_teeth origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = peerless_atomic_clock } }
+			}
+			give_specimen = { key = peerless_atomic_clock origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = pilgrimage_last_days } }
+			}
+			give_specimen = { key = pilgrimage_last_days origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = planet_crystalose } }
+			}
+			give_specimen = { key = planet_crystalose origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = planet_super_roots } }
+			}
+			give_specimen = { key = planet_super_roots origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = planetary_sculpture } }
+			}
+			give_specimen = { key = planetary_sculpture origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = rainaissance } }
+			}
+			give_specimen = { key = rainaissance origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = reparation_invoice } }
+			}
+			give_specimen = { key = reparation_invoice origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = shipyard_schematics } }
+			}
+			give_specimen = { key = shipyard_schematics origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = sniran_spikes } }
+			}
+			give_specimen = { key = sniran_spikes origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = sonic_reflective_prism } }
+			}
+			give_specimen = { key = sonic_reflective_prism origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = spiraling_attraction } }
+			}
+			give_specimen = { key = spiraling_attraction origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = star_mall_map } }
+			}
+			give_specimen = { key = star_mall_map origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = tarblac_shimmer } }
+			}
+			give_specimen = { key = tarblac_shimmer origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = the_planet_orchestra } }
+			}
+			give_specimen = { key = the_planet_orchestra origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = torn_solar_sail } }
+			}
+			give_specimen = { key = torn_solar_sail origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = toxic_bio_engine } }
+			}
+			give_specimen = { key = toxic_bio_engine origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = tree_of_life_sample } }
+			}
+			give_specimen = { key = tree_of_life_sample origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = uddloran_pelts } }
+			}
+			give_specimen = { key = uddloran_pelts origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = warning_monolith } }
+			}
+			give_specimen = { key = warning_monolith origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = zombie_probe } }
+			}
+			give_specimen = { key = zombie_probe origin = artifact_analysis }
+		}
+		1 = {
+			modifier = {
+				factor = 0
+				owner = { NOT = { can_give_specimen = zulcor_wings } }
+			}
+			give_specimen = { key = zulcor_wings origin = artifact_analysis }
+		}
+	}
+}

@@ -1,0 +1,13 @@
+ar_award_analysis_specimen = {
+	if = {
+		limit = { ar_can_award_vanilla_analysis_specimen = yes }
+		artifact_analysis_effect = yes
+	}
+	else_if = {
+		limit = {
+			ar_has_extended_analysis = yes
+			ar_can_award_reserve_specimen = yes
+		}
+		ar_award_reserve_specimen = yes
+	}
+}
