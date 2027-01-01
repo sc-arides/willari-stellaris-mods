@@ -50,6 +50,18 @@ Lokální mod má přímo v `mod\` soubor `.mod`, kterým launcher odkazuje na s
 
 V lokálních modech jsou herní definice v `common\` rozdělené podle typu, například do `buildings\`, `component_templates\`, `defines\`, `section_templates\` a `ship_sizes\`. Pokud je mod obsahuje, `events\` slouží pro události, `localisation\` pro zobrazované texty, `gfx\` a `interface\` pro grafiku a uživatelské rozhraní, `flags\` pro vlajky a `sound\` pro zvuky.
 
+## Vlastní obrazovky a menu
+
+Pro malé samostatné menu použij diplomatickou událost s vlastním GUI. Funkční předloha je `mod\repeatable_whitelist\`, zejména `events\rwl_menu.txt` a `interface\rwl_whitelist.gui`.
+
+1. V `interface\<prefix>_menu.gui` přidej pod `guiTypes` vlastní `containerWindowType` s jedinečným `name`. Vyjdi z funkční předlohy nebo z instalačního `interface\diplomacy_event_view.gui` (`DiplomaticEventWindow`); původní okno nepřepisuj. Zachovej názvy, typy a zanoření prvků, které hra hledá. Nepoužívané části (portrét, údaje o říši, TTS atd.) přesuň mimo viditelnou plochu (`y = -20000`), nemaž je. Chybějící prvky jako `portrait`, `portrait_background`, `tts_button` nebo `EVENT_DIPLO\action_desc` způsobily pád při otevření.
+2. V `events\` založ vlastní `namespace`. Každá stránka je `country_event` s `is_triggered_only = yes`, `diplomatic = yes`, `custom_gui = <název_okna>` a lokalizačními klíči `title` a `desc`. Hra vkládá volby `option` do `listboxType` pojmenovaného `option_list` uvnitř `EVENT_DIPLO`. Na každé stránce dej jako první bezpečnou volbu `option = { name = CLOSE default_hide_option = yes }`, bez efektu a bez další události. Použije ji horní X; navigaci zpět dej do samostatné volby.
+3. Pro řádky používej standardní tlačítka události: **nedávej `custom_gui` do jednotlivých `option`**, jen do události samotné. Vlastní řádky v Repeatable Whitelist měly stejně posunuté hitboxy i při shodných rozměrech tlačítka a kontejneru. Dostatek místa zajisti rozměry seznamu a standardním scrollbarem, ne změnou globální šablony `event_option_entry`.
+4. Lokalizaci ulož jako UTF‑8 s BOM. Ikony vkládej přímo do lokalizovaného popisku jako `£<prefix>_ikona£`; odpovídající sprite v `interface\*.gfx` musí mít jméno `GFX_text_<prefix>_ikona`. Použij texturu v cílové velikosti (v tomto menu 24 × 24 px). Pokud nativní tlačítka text centrují, ale řádky mají začínat na stejné levé hraně, lze popisky dorovnat koncovým průhledným spritem na stejnou šířku podle metrik fontu. Předloha je `interface\rwl_technology_icons.gfx` a `localisation\english\rwl_l_english.yml`.
+5. Menu otevři např. ediktem v `common\edicts\` s `length = 0`, `resources = { category = edicts }`, `potential = { is_ai = no }`, `ai_weight = { weight = 0 }` a efektem `hidden_effect = { country_event = { id = <namespace>.1 } }`. Z existujícího panelu lze stejnou událost otevřít přes `effectbuttonType` a pojmenovaný efekt v `common\button_effects\`; v tomto kontextu je hráčova říše `from`. Pokud jiný mod nahrazuje stejný `.gui` soubor panelu, uprav jeho variantu v samostatném kompatibilním modu uvedeném za oběma závislostmi. Příklad pro panel výzkumu je `mod\repeatable_whitelist_uiod\interface\technology_view.gui`.
+
+Po načtení modu ověř přímo ve hře otevření, navigaci, zavření přes X i to, že kurzor zvýrazňuje správný řádek po celé výšce tlačítka. Při pádu či chybě hledej název vlastního okna v `logs\error.log` a v posledním adresáři pod `crashes\`; zprávy `Could not find … in window …` určují chybějící typ, název a rodičovské okno.
+
 ## Pravidla pro nové mody
 
 - Pro každý nový mod založ v `mod\` vlastní složku s `descriptor.mod` a přímo v `mod\` přidej odpovídající soubor `.mod`.
