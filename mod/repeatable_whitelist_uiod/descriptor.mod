@@ -1,4 +1,5 @@
 name="Repeatable whitelist - UI Overhaul Dynamic"
+picture="thumbnail.png"
 tags={
 	"Fixes"
 	"Utilities"
