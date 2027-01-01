@@ -46,7 +46,7 @@ acidic_spores = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -62,7 +62,7 @@ adakkaria_propaganda_poster = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 1
+		planet_stability_add = 2
 	}
 }
 
@@ -92,7 +92,7 @@ alien_brain_scans = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 10
+		country_edict_fund_add = 100
 	}
 }
 
@@ -108,6 +108,7 @@ alien_dining_set = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -155,6 +156,7 @@ alien_toy = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -190,7 +192,7 @@ aluminium_plaque = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -337,7 +339,7 @@ ancient_nanites = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.025
+		pop_environment_tolerance = 0.05
 	}
 }
 
@@ -357,7 +359,7 @@ ancient_nuclear_armament = {
 
 	resources = {
 		produces = {
-			unity = 20
+			unity = 10
 		}
 	}
 }
@@ -403,7 +405,7 @@ ancient_satellite = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_hull_mult = 0.07
+		ship_hull_mult = 0.14
 	}
 }
 
@@ -461,6 +463,7 @@ ballad_of_the_sable_knight = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -537,7 +540,7 @@ black_needle_ledger = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 15
+		country_edict_fund_add = 150
 	}
 }
 
@@ -594,7 +597,7 @@ captain_ness_logbook = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -662,7 +665,7 @@ cenotaph_display = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		space_fauna_ship_damage_mult = 0.03
+		space_fauna_ship_damage_mult = 0.06
 	}
 }
 
@@ -725,7 +728,7 @@ chambered_clay_pot = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -740,7 +743,7 @@ claw_of_the_trickster = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 4
+		planet_stability_add = 8
 	}
 }
 
@@ -755,7 +758,7 @@ confessions_benefactors = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 15
+		country_edict_fund_add = 150
 	}
 }
 
@@ -803,7 +806,7 @@ coprolite = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -824,7 +827,7 @@ cosmic_diamond_fragment = {
 
 	resources = {
 		produces = {
-			rare_crystals = 150
+			rare_crystals = 15
 		}
 	}
 }
@@ -841,6 +844,7 @@ crimson_nimkips = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -855,7 +859,7 @@ crystal_core = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		space_fauna_growth_rate_mult = 0.1
+		space_fauna_growth_rate_mult = 0.5
 	}
 }
 
@@ -896,7 +900,7 @@ crystal_sphere_fragments = {
 
 	resources = {
 		produces = {
-			astral_threads = 120
+			astral_threads = 12
 		}
 	}
 }
@@ -996,7 +1000,7 @@ cutholoid_digestive_acids = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		space_fauna_ship_damage_mult = 0.05
+		space_fauna_ship_damage_mult = 0.1
 	}
 }
 
@@ -1073,7 +1077,7 @@ dathnak_gas = {
 
 	resources = {
 		produces = {
-			exotic_gases = 100
+			exotic_gases = 10
 		}
 	}
 }
@@ -1131,7 +1135,7 @@ decayed_satellite = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -1146,7 +1150,7 @@ declaration_of_animosity = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 5
+		country_edict_fund_add = 50
 	}
 }
 
@@ -1167,7 +1171,7 @@ declaration_of_friendship = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.01
+		country_unity_produces_mult = 0.02
 	}
 }
 
@@ -1182,7 +1186,7 @@ derelict_cybrex_warform = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_hull_mult = 0.1
+		ship_hull_mult = 0.2
 	}
 }
 
@@ -1223,7 +1227,7 @@ destroyed_mascot_of_colony = {
 
 	resources = {
 		produces = {
-			unity = 70
+			unity = 35
 		}
 	}
 }
@@ -1301,7 +1305,7 @@ doomsday_scrolls = {
 
 	resources = {
 		produces = {
-			unity = 50
+			unity = 25
 		}
 	}
 }
@@ -1392,7 +1396,7 @@ enormous_scrambled_albumen = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 10
+			alloys = 1
 		}
 	}
 }
@@ -1413,7 +1417,7 @@ epic_of_zarqlan = {
 
 	resources = {
 		produces = {
-			unity = 50
+			unity = 25
 		}
 	}
 }
@@ -1491,7 +1495,7 @@ extradimensional_fungus = {
 
 	resources = {
 		produces = {
-			exotic_gases = 150
+			exotic_gases = 15
 		}
 	}
 }
@@ -1507,7 +1511,7 @@ fevorian_blueprints = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_weapon_damage = 0.05
+		ship_weapon_damage = 0.1
 	}
 }
 
@@ -1522,7 +1526,7 @@ figurehead_hyacinth = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_hull_mult = 0.1
+		ship_hull_mult = 0.2
 	}
 }
 
@@ -1542,7 +1546,7 @@ first_defiled_astronaut = {
 
 	resources = {
 		produces = {
-			unity = 50
+			unity = 25
 		}
 	}
 }
@@ -1563,7 +1567,7 @@ first_league_crew_manifest = {
 
 	resources = {
 		produces = {
-			alloys = 40
+			alloys = 4
 		}
 	}
 }
@@ -1580,6 +1584,7 @@ fish_in_the_sea_sheet_music = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 700
+		planet_stability_add = 1
 	}
 }
 
@@ -1609,7 +1614,7 @@ flooded_settlement_mound = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.01
+		pop_environment_tolerance = 0.02
 	}
 }
 
@@ -1693,7 +1698,7 @@ fossilized_voidworm_tooth = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -1746,7 +1751,7 @@ fractured_planet = {
 
 	resources = {
 		produces = {
-			volatile_motes = 50
+			volatile_motes = 5
 		}
 	}
 }
@@ -1791,7 +1796,7 @@ fragmented_zroni_archive = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -1828,6 +1833,7 @@ gamma_resistant_flora = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -1929,7 +1935,7 @@ golden_phonograph_record = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.04
+		country_unity_produces_mult = 0.08
 	}
 }
 
@@ -1949,7 +1955,7 @@ golem_contortionist_dna = {
 
 	resources = {
 		produces = {
-			rare_crystals = 150
+			rare_crystals = 15
 		}
 	}
 }
@@ -2070,6 +2076,7 @@ hot_ice = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -2117,7 +2124,7 @@ hyper_mulch = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 20
+			alloys = 2
 		}
 	}
 }
@@ -2166,7 +2173,7 @@ hyperfertile_soil = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 15
+			alloys = 1.5
 		}
 	}
 }
@@ -2277,7 +2284,7 @@ inetian_model_manual = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_speed_mult = 0.08
+		ship_speed_mult = 0.2
 	}
 }
 
@@ -2313,7 +2320,7 @@ interdimensional_treaty = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.01
+		country_unity_produces_mult = 0.02
 	}
 }
 
@@ -2328,7 +2335,7 @@ intergalactic_projectile = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_weapon_damage = 0.03
+		ship_weapon_damage = 0.06
 	}
 }
 
@@ -2385,7 +2392,7 @@ irassian_digital_atlas = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 2
+		planet_stability_add = 4
 	}
 }
 
@@ -2435,7 +2442,7 @@ khalanka_crystallized_corpses = {
 
 	resources = {
 		produces = {
-			rare_crystals = 150
+			rare_crystals = 15
 		}
 	}
 }
@@ -2451,7 +2458,7 @@ khamdai_magil_sha = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 2
+		planet_stability_add = 4
 	}
 }
 
@@ -2518,6 +2525,7 @@ last_copy_of_the_prince = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 700
+		planet_stability_add = 1
 	}
 }
 
@@ -2582,7 +2590,7 @@ leviathan_scale = {
 
 	resources = {
 		produces = {
-			alloys = 80
+			alloys = 8
 		}
 	}
 }
@@ -2620,6 +2628,7 @@ localised_aurora_borealis = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -2656,6 +2665,7 @@ lunatic_broker_therapy_box = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -2682,7 +2692,7 @@ manifesti_piece = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			unity = 50
+			unity = 25
 		}
 	}
 }
@@ -2731,7 +2741,7 @@ manna_fruit = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -2768,7 +2778,7 @@ medal_for_services_to_diplomacy = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 15
+		country_edict_fund_add = 150
 	}
 }
 
@@ -2784,6 +2794,7 @@ megacorpse_hyperguitar = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -2804,7 +2815,7 @@ memorial_for_bubbles = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.02
+		country_unity_produces_mult = 0.04
 	}
 }
 
@@ -2845,7 +2856,7 @@ memorial_to_homeworld = {
 
 	resources = {
 		produces = {
-			unity = 70
+			unity = 35
 		}
 	}
 }
@@ -2877,6 +2888,7 @@ memory_orbs = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -2897,7 +2909,7 @@ mercenary_story = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.005
+		country_unity_produces_mult = 0.01
 	}
 }
 
@@ -2917,7 +2929,7 @@ metallic_snow = {
 
 	resources = {
 		produces = {
-			alloys = 40
+			alloys = 4
 		}
 	}
 }
@@ -3094,7 +3106,7 @@ mutated_fumongus = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		ship_sensor_range_add = 1
+		ship_cloaking_strength_add = 1
 	}
 }
 
@@ -3124,7 +3136,7 @@ namarian_colonist_standard = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 3
+		planet_stability_add = 6
 	}
 }
 
@@ -3171,7 +3183,7 @@ namarian_vessel_heraldry = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 2
+		planet_stability_add = 4
 	}
 }
 
@@ -3186,7 +3198,7 @@ nanite_sludge = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 5
+		country_edict_fund_add = 50
 	}
 }
 
@@ -3206,7 +3218,7 @@ obsidian_obelisk_fragment = {
 
 	resources = {
 		produces = {
-			astral_threads = 90
+			astral_threads = 9
 		}
 	}
 }
@@ -3222,7 +3234,7 @@ oiled_fabric = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 1
+		planet_stability_add = 2
 	}
 }
 
@@ -3237,7 +3249,7 @@ organic_computer = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 2
+		planet_stability_add = 4
 	}
 }
 
@@ -3252,7 +3264,7 @@ organic_machine_interface_sculpture = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 2
+		planet_stability_add = 4
 	}
 }
 
@@ -3398,7 +3410,7 @@ pet_collar = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		space_fauna_ship_damage_mult = 0.04
+		space_fauna_ship_damage_mult = 0.08
 	}
 }
 
@@ -3418,7 +3430,7 @@ perikan_tapico_jewel = {
 
 	resources = {
 		produces = {
-			rare_crystals = 200
+			rare_crystals = 20
 		}
 	}
 }
@@ -3460,7 +3472,7 @@ pilgrimage_last_days = {
 
 	resources = {
 		produces = {
-			unity = 20
+			unity = 10
 		}
 	}
 }
@@ -3509,7 +3521,7 @@ planet_crystalose = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -3525,7 +3537,7 @@ planet_pushing_thruster = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		command_limit_add = 20
+		command_limit_add = 40
 	}
 }
 
@@ -3573,7 +3585,7 @@ planet_super_roots = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 5
+			alloys = 0.5
 		}
 	}
 }
@@ -3692,6 +3704,7 @@ rainaissance = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -3727,7 +3740,7 @@ reparation_invoice = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 5
+		country_edict_fund_add = 50
 	}
 }
 
@@ -3762,7 +3775,7 @@ resonant_diffusion_crystal = {
 
 	resources = {
 		produces = {
-			rare_crystals = 100
+			rare_crystals = 10
 		}
 	}
 }
@@ -3778,7 +3791,7 @@ retarax_hunting_trophies = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		starbase_shipyard_space_fauna_build_speed_mult = 0.02
+		starbase_shipyard_space_fauna_build_speed_mult = 0.1
 	}
 }
 
@@ -3846,7 +3859,7 @@ rudari_death_laser_prototype = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_weapon_damage = 0.07
+		ship_weapon_damage = 0.14
 	}
 }
 
@@ -3877,6 +3890,7 @@ scent_based_information_device = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 500
+		planet_stability_add = 1
 	}
 }
 
@@ -3980,7 +3994,7 @@ shipyard_schematics = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_hull_mult = 0.05
+		ship_hull_mult = 0.1
 	}
 }
 
@@ -3995,7 +4009,7 @@ sky_dragon = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		country_vivarium_max_capacity_add = 50
+		country_vivarium_max_capacity_add = 250
 	}
 }
 
@@ -4010,7 +4024,7 @@ smeegibb_statue = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 3
+		planet_stability_add = 6
 	}
 }
 
@@ -4047,6 +4061,7 @@ sonic_reflective_prism = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -4061,7 +4076,7 @@ spaceborne_hunter_handbook = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_damage_against_space_fauna_mult = 0.07
+		ship_damage_against_space_fauna_mult = 0.25
 	}
 }
 
@@ -4076,7 +4091,7 @@ spaceborne_xeno_encyclopedia = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		country_vivarium_max_capacity_add = 50
+		country_vivarium_max_capacity_add = 250
 	}
 }
 
@@ -4106,7 +4121,7 @@ spirit_of_the_unshackled = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		planet_stability_add = 4
+		planet_stability_add = 8
 	}
 }
 
@@ -4249,7 +4264,7 @@ symbiotic_fruit = {
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
-			alloys = 10
+			alloys = 1
 		}
 	}
 }
@@ -4297,7 +4312,7 @@ terraforming_case_study = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.025
+		pop_environment_tolerance = 0.05
 	}
 }
 terraforming_case_study_dry = {
@@ -4311,7 +4326,7 @@ terraforming_case_study_dry = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.025
+		pop_environment_tolerance = 0.05
 	}
 }
 terraforming_case_study_frozen = {
@@ -4325,7 +4340,7 @@ terraforming_case_study_frozen = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.025
+		pop_environment_tolerance = 0.05
 	}
 }
 
@@ -4361,7 +4376,7 @@ terraforming_records = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.025
+		pop_environment_tolerance = 0.05
 	}
 }
 
@@ -4497,7 +4512,7 @@ tiyanki_radioactive_sac = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		space_fauna_ship_hull_mult = 0.1
+		space_fauna_ship_hull_mult = 0.2
 	}
 }
 
@@ -4601,7 +4616,7 @@ triggerless_gun = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		ship_weapon_damage = 0.03
+		ship_weapon_damage = 0.06
 	}
 }
 
@@ -4654,7 +4669,7 @@ underworld_cantina_sign = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_unity_produces_mult = 0.02
+		country_unity_produces_mult = 0.04
 	}
 }
 
@@ -4670,6 +4685,7 @@ unfinished_manifesto = {
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
 		pop_government_ethic_attraction = 0.2
+		country_edict_fund_add = 25
 	}
 }
 
@@ -4685,6 +4701,7 @@ uranium_glassware = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 }
 
@@ -4699,7 +4716,7 @@ vault_of_polaris = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		country_vivarium_max_capacity_add = 75
+		country_vivarium_max_capacity_add = 250
 	}
 }
 
@@ -4715,6 +4732,7 @@ veil_of_selene = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 700
+		planet_stability_add = 1
 	}
 }
 
@@ -4734,7 +4752,7 @@ verdingo_tendril_hook = {
 
 	resources = {
 		produces = {
-			alloys = 60
+			alloys = 6
 		}
 	}
 }
@@ -4782,7 +4800,7 @@ voidworm_amniotics = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		starbase_shipyard_space_fauna_build_speed_mult = 0.05
+		starbase_shipyard_space_fauna_build_speed_mult = 0.25
 	}
 }
 
@@ -4802,7 +4820,7 @@ voidworm_heart = {
 
 	resources = {
 		produces = {
-			unity = 100
+			unity = 50
 		}
 	}
 }
@@ -4819,6 +4837,7 @@ vultaum_religious_pamphlet = {
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
 		pop_government_ethic_attraction = 0.2
+		country_edict_fund_add = 25
 	}
 }
 
@@ -4834,6 +4853,7 @@ vultaum_vr_video_game = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 700
+		planet_stability_add = 1
 	}
 }
 
@@ -4906,7 +4926,7 @@ wormhole_fur = {
 
 	resources = {
 		produces = {
-			astral_threads = 90
+			astral_threads = 9
 		}
 	}
 }
@@ -4944,6 +4964,7 @@ ytterite_kaleidoscopic_fascinator = {
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		planet_amenities_add = 1000
+		planet_stability_add = 1.5
 	}
 }
 
@@ -4958,7 +4979,7 @@ ytterite_royal_scepter = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		country_edict_fund_add = 20
+		country_edict_fund_add = 200
 	}
 }
 
@@ -4994,7 +5015,7 @@ yuht_cryo_pod = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		pop_environment_tolerance = 0.05
+		pop_environment_tolerance = 0.1
 	}
 }
 
@@ -5097,7 +5118,7 @@ zulcor_wings = {
 
 	resources = {
 		produces = {
-			alloys = 20
+			alloys = 2
 		}
 	}
 }
@@ -5141,7 +5162,7 @@ infernal_figurine = {
 
 	resources = {
 		produces = {
-			unity = 30
+			unity = 15
 		}
 	}
 }
@@ -5159,6 +5180,7 @@ lava_surfboard = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
 		potential = { has_country_flag = had_lava_sports }
 		planet_amenities_add = 300
+		planet_stability_add = 0.5
 	}
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
@@ -5272,7 +5294,7 @@ steris_core_conspiracy_specimen = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		ship_speed_mult = 0.1
+		ship_speed_mult = 0.25
 	}
 }
 
@@ -5292,7 +5314,7 @@ holy_symbol = {
 
 	resources = {
 		produces = {
-			unity = 100
+			unity = 50
 		}
 	}
 }
@@ -5313,7 +5335,7 @@ lost_makers_predecessor_components = {
 
 	resources = {
 		produces = {
-			unity = 100
+			unity = 50
 		}
 	}
 }
