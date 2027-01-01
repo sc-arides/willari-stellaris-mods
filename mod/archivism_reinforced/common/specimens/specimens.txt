@@ -38,11 +38,11 @@ acidic_spores = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -135,11 +135,11 @@ alien_jewelry = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 30
+			trade = 15
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -219,11 +219,11 @@ ammoniaphytus = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 60
+			trade = 30
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -266,11 +266,11 @@ ancient_bust = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 30
+			trade = 15
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -319,11 +319,11 @@ ancient_laser_pointer = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 30
+			trade = 15
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -446,7 +446,7 @@ asteroid_fossils = {
 
 	resources = {
 		produces = {
-			minerals = 20
+			minerals = 10
 		}
 	}
 }
@@ -478,7 +478,7 @@ beauty_of_planet = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		logistic_growth_mult = 0.02
+		logistic_growth_mult = 0.04
 	}
 }
 
@@ -520,11 +520,11 @@ black_needle_ceremonial_sword = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 60
+			trade = 30
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -624,11 +624,11 @@ carnivorous_megaflora = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 20
+			consumer_goods = 10
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -649,7 +649,7 @@ castaway_robot = {
 
 	resources = {
 		produces = {
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -798,11 +798,11 @@ coprolite = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -879,7 +879,7 @@ crystal_nest_fragments = {
 
 	resources = {
 		produces = {
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -942,7 +942,7 @@ cult_pendant = {
 
 	resources = {
 		produces = {
-			minerals = 20
+			minerals = 10
 		}
 	}
 }
@@ -1020,7 +1020,7 @@ cybrex_mining_column = {
 
 	resources = {
 		produces = {
-			minerals = 60
+			minerals = 30
 		}
 	}
 }
@@ -1269,7 +1269,7 @@ dimensional_endothelial_lining = {
 
 	resources = {
 		produces = {
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -1347,7 +1347,7 @@ electric_life = {
 
 	resources = {
 		produces = {
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -1388,11 +1388,11 @@ enormous_scrambled_albumen = {
 					is_infernal = no
 				}
 			}
-			food = 40
+			food = 20
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 40
+			minerals = 20
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -1690,11 +1690,11 @@ fossilized_voidworm_tooth = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -1726,11 +1726,11 @@ fossilized_vultaum_remains = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 80
+			consumer_goods = 40
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 80
+			energy = 40
 		}
 	}
 }
@@ -1853,7 +1853,7 @@ gargantua_megalus = {
 
 	resources = {
 		produces = {
-			minerals = 20
+			minerals = 10
 		}
 	}
 }
@@ -1869,7 +1869,7 @@ genesis_core = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		planet_pop_assembly_mult = 0.06
+		planet_pop_assembly_mult = 0.15
 	}
 }
 
@@ -1884,7 +1884,7 @@ genetic_code = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		bonus_pop_growth_mult = 0.06
+		bonus_pop_growth_mult = 0.12
 	}
 }
 
@@ -2013,11 +2013,11 @@ heart_of_the_pulsar = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 100
+			trade = 50
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -2059,7 +2059,7 @@ high_geode_of_the_molluscoids = {
 
 	resources = {
 		produces = {
-			minerals = 40
+			minerals = 20
 		}
 	}
 }
@@ -2116,11 +2116,11 @@ hyper_mulch = {
 					is_infernal = no
 				}
 			}
-			food = 80
+			food = 40
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 80
+			minerals = 40
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -2165,11 +2165,11 @@ hyperfertile_soil = {
 					is_infernal = no
 				}
 			}
-			food = 60
+			food = 30
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 60
+			minerals = 30
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -2264,11 +2264,11 @@ inet_trade_manifesto = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 60
+			trade = 30
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -2422,7 +2422,7 @@ key_to_fertility = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		logistic_growth_mult = 0.06
+		logistic_growth_mult = 0.12
 	}
 }
 
@@ -2570,7 +2570,7 @@ last_mharin_kharin = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		logistic_growth_mult = 0.08
+		logistic_growth_mult = 0.16
 	}
 }
 
@@ -2733,11 +2733,11 @@ manna_fruit = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -2945,7 +2945,7 @@ minamar_chandelier = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		logistic_growth_mult = 0.04
+		logistic_growth_mult = 0.08
 	}
 }
 
@@ -2986,7 +2986,7 @@ mini_moon_dust = {
 
 	resources = {
 		produces = {
-			minerals = 40
+			minerals = 20
 		}
 	}
 }
@@ -3007,7 +3007,7 @@ mining_transmitter = {
 
 	resources = {
 		produces = {
-			minerals = 20
+			minerals = 10
 		}
 	}
 }
@@ -3035,11 +3035,11 @@ miracle_cream = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 100
+			trade = 50
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -3121,7 +3121,7 @@ mutative_digestive_fluids = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		terraform_speed_mult = 0.2
+		terraform_speed_mult = 0.4
 	}
 }
 
@@ -3163,11 +3163,11 @@ namarian_sculpture = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 30
+			trade = 15
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -3333,11 +3333,11 @@ path_to_progress = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 150
+			trade = 75
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 80
+			energy = 40
 		}
 	}
 }
@@ -3513,11 +3513,11 @@ planet_crystalose = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -3577,11 +3577,11 @@ planet_super_roots = {
 					is_infernal = no
 				}
 			}
-			food = 20
+			food = 10
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 20
+			minerals = 10
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -3601,7 +3601,7 @@ planet_vaccine = {
 
 	triggered_country_modifier = {
 		mult = value:historical_item_specimens_modifiers_mult
-		logistic_growth_mult = 0.08
+		logistic_growth_mult = 0.16
 	}
 }
 
@@ -3616,7 +3616,7 @@ planetary_sculpture = {
 
 	triggered_country_modifier = {
 		mult = value:aesthetic_wonder_specimens_modifiers_mult
-		logistic_growth_mult = 0.02
+		logistic_growth_mult = 0.04
 	}
 }
 
@@ -3672,7 +3672,7 @@ psionic_entity_residue = {
 
 	resources = {
 		produces = {
-			energy = 80
+			energy = 40
 		}
 	}
 }
@@ -3688,7 +3688,7 @@ radiated_remains = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		terraform_speed_mult = 0.1
+		terraform_speed_mult = 0.2
 	}
 }
 
@@ -3724,7 +3724,7 @@ reactive_rock = {
 
 	resources = {
 		produces = {
-			minerals = 40
+			minerals = 20
 		}
 	}
 }
@@ -3818,11 +3818,11 @@ robe_of_the_golden_broker = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 150
+			trade = 75
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 80
+			energy = 40
 		}
 	}
 }
@@ -3843,7 +3843,7 @@ rock_jellies = {
 
 	resources = {
 		produces = {
-			minerals = 80
+			minerals = 40
 		}
 	}
 }
@@ -3953,11 +3953,11 @@ sembelami_alms_basket = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 100
+			trade = 50
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -4148,11 +4148,11 @@ star_mall_map = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 30
+			trade = 15
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -4194,7 +4194,7 @@ striated_sand = {
 
 	resources = {
 		produces = {
-			minerals = 20
+			minerals = 10
 		}
 	}
 }
@@ -4256,11 +4256,11 @@ symbiotic_fruit = {
 					is_infernal = no
 				}
 			}
-			food = 40
+			food = 20
 		}
 		produces = {
 			trigger = { owner = { is_lithoid = yes } }
-			minerals = 40
+			minerals = 20
 		}
 		produces = {
 			trigger = { owner = { is_infernal = yes } }
@@ -4292,11 +4292,11 @@ tarblac_shimmer = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 20
+			consumer_goods = 10
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -4403,11 +4403,11 @@ the_final_sacrifice = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 100
+			trade = 50
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -4435,11 +4435,11 @@ the_mask_of_transformation = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 60
+			trade = 30
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -4596,11 +4596,11 @@ tricorne_of_aussan = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 100
+			trade = 50
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -4643,11 +4643,11 @@ uddloran_pelts = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 20
+			consumer_goods = 10
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -4780,11 +4780,11 @@ vibrating_crystal = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 60
+			consumer_goods = 30
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 60
+			energy = 30
 		}
 	}
 }
@@ -4880,11 +4880,11 @@ warning_monolith = {
 	resources = {
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = yes } }
-			consumer_goods = 20
+			consumer_goods = 10
 		}
 		produces = {
 			trigger = { owner = { country_uses_consumer_goods = no } }
-			energy = 20
+			energy = 10
 		}
 	}
 }
@@ -5042,11 +5042,11 @@ yuht_crystal_skull = {
 	resources = {
 		produces = {
 			trigger = { owner = { is_gestalt = no } }
-			trade = 60
+			trade = 30
 		}
 		produces = {
 			trigger = { owner = { is_gestalt = yes } }
-			energy = 40
+			energy = 20
 		}
 	}
 }
@@ -5083,7 +5083,7 @@ zone_a_sedative = {
 
 	triggered_country_modifier = {
 		mult = value:xeno_geology_specimens_modifiers_mult
-		terraform_speed_mult = 0.1
+		terraform_speed_mult = 0.2
 	}
 }
 
@@ -5191,7 +5191,7 @@ lava_surfboard = {
 	resources = {
 		produces = {
 			trigger = { owner = { NOT = { has_country_flag = had_lava_sports } } }
-			trade = 50
+			trade = 25
 		}
 	}
 }
